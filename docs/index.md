@@ -3,7 +3,7 @@
 A streamlined desktop tool that crafts Google Apps Script code to triage Gmail threads and move them to the Trash safely.
 
 ## Download
-- [Download the latest build](../GmailCleanupBuilder.exe) (Windows 64-bit)
+- [Download the latest build](https://github.com/sagarsorathiya/GmailCleanupBuilder/blob/main/GmailCleanupBuilder.exe) (Windows 64-bit)
 
 ## Core Features
 - Filter by age in days or a specific date (before/after) with a calendar picker.
